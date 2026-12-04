@@ -20,6 +20,7 @@ ENTRY = (
 )
 
 assert ENTRY.strip() and len(ENTRY) <= 1000
+# Timing note: 30 seconds stirring plus 1 minute setting is what keeps it soft.
 
 
 def main():
